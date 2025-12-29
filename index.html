@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-визитка Самира</title>
+    <!-- Подключение иконок Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Подключение CSS файла -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== НАВИГАЦИОННАЯ ПАНЕЛЬ ========== -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <!-- Логотип с акцентной точкой -->
+            <a href="#home" class="nav-logo">Самира<span>.</span>Dev</a>
+            
+            <!-- Основное меню навигации -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Главная</a></li>
+                <li class="nav-item"><a href="#achievements" class="nav-link">Достижения</a></li>
+                <li class="nav-item"><a href="#technologies" class="nav-link">Технологии</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            
+            <!-- Бургер-меню для мобильных устройств -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== ГЛАВНАЯ СЕКЦИЯ (HERO) ========== -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <!-- Текстовая часть -->
+            <div class="hero-text">
+                <h1>Привет! Я Самира — веб-разработчик</h1>
+                <h2>Создаю современные и удобные сайты</h2>
+                <p>
+                    Занимаюсь фронтенд-разработкой, адаптивной вёрсткой и созданием
+                    пользовательских интерфейсов. Помогаю превращать идеи в работающие сайты.
+                </p>
+                <!-- Кнопки для навигации -->
+                <div class="hero-buttons">
+                    <a href="#achievements" class="btn" id="achievementsBtn">Мои достижения</a>
+                    <a href="#technologies" class="btn btn-secondary" id="technologiesBtn">Мои технологии</a>
+                    <button class="btn" id="contactBtn">Связаться со мной</button>
+                </div>
+            </div>
+
+            <!-- Изображение -->
+            <div class="hero-image">
+                <!-- ВСТАВЬТЕ СВОЮ ФОТОГРАФИЮ ЗДЕСЬ -->
+                <img src="./photo_2025-12-29_18-52-17.jpg" alt="Фото веб-разработчика">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== СЕКЦИЯ ДОСТИЖЕНИЙ ========== -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Мои достижения</h2>
+                <p class="section-subtitle">Вот что я освоила за время обучения веб-разработке</p>
+            </div>
+
+            <!-- Сетка карточек достижений -->
+            <div class="achievements-grid">
+                <!-- Карточка 1: Профессиональная вёрстка -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Профессиональная вёрстка</h3>
+                        <p class="achievement-description">
+                            Освоила семантическую HTML-разметку и современные CSS-технологии, 
+                            включая Flexbox и Grid. Создаю валидные, кроссбраузерные и 
+                            адаптивные макеты.
+                        </p>
+                        <div class="achievement-stats">
+                            <span><i class="fas fa-check-circle"></i> 20+ проектов</span>
+                            <span><i class="fas fa-star"></i> 100% валидация</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2: Адаптивный дизайн -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Адаптивный дизайн</h3>
+                        <p class="achievement-description">
+                            Создаю сайты, которые идеально отображаются на всех устройствах 
+                            — от смартфонов до десктопов. Использую mobile-first подход и 
+                            медиа-запросы.
+                        </p>
+                        <div class="achievement-stats">
+                            <span><i class="fas fa-check-circle"></i> 15+ адаптивных сайтов</span>
+                            <span><i class="fas fa-star"></i> Perfect Lighthouse score</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3: Публикация проектов -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Публикация проектов</h3>
+                        <p class="achievement-description">
+                            Научилась разворачивать веб-приложения на GitHub Pages и других 
+                            хостингах. Владею Git для контроля версий и командной работы.
+                        </p>
+                        <div class="achievement-stats">
+                            <span><i class="fas fa-check-circle"></i> 10+ опубликованных работ</span>
+                            <span><i class="fas fa-star"></i> Активный GitHub профиль</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4: Работа с дизайном -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Работа с дизайном</h3>
+                        <p class="achievement-description">
+                            Умею работать с Figma и Adobe XD, превращая дизайн-макеты в 
+                            работающий код. Понимаю принципы UI/UX для создания 
+                            удобных интерфейсов.
+                        </p>
+                        <div class="achievement-stats">
+                            <span><i class="fas fa-check-circle"></i> 8+ реализованных макетов</span>
+                            <span><i class="fas fa-star"></i> Pixel-perfect вёрстка</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== СЕКЦИЯ ТЕХНОЛОГИЙ ========== -->
+    <section class="technologies" id="technologies">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Технологии, которыми я владею</h2>
+                <p class="section-subtitle">Инструменты и технологии, которые использую в своей работе</p>
+            </div>
+
+            <!-- Сетка карточек технологий -->
+            <div class="tech-grid">
+                <!-- Технология 1: HTML5 -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h3 class="tech-title">HTML5</h3>
+                        <div class="tech-level">
+                            <div class="level-bar">
+                                <div class="level-progress" style="width: 95%"></div>
+                            </div>
+                            <span class="level-text">95%</span>
+                        </div>
+                        <p class="tech-description">
+                            Семантическая разметка, доступность (ARIA), современные API. 
+                            Создаю структурированные, понятные и оптимизированные веб-страницы.
+                        </p>
+                        <ul class="tech-features">
+                            <li><i class="fas fa-check"></i> Семантические теги</li>
+                            <li><i class="fas fa-check"></i> Формы и валидация</li>
+                            <li><i class="fas fa-check"></i> Доступность (WCAG)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Технология 2: CSS3 -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h3 class="tech-title">CSS3</h3>
+                        <div class="tech-level">
+                            <div class="level-bar">
+                                <div class="level-progress" style="width: 90%"></div>
+                            </div>
+                            <span class="level-text">90%</span>
+                        </div>
+                        <p class="tech-description">
+                            Flexbox, Grid, анимации, переменные CSS. Адаптивный и отзывчивый дизайн 
+                            с использованием современных методик вёрстки.
+                        </p>
+                        <ul class="tech-features">
+                            <li><i class="fas fa-check"></i> Flexbox & Grid</li>
+                            <li><i class="fas fa-check"></i> CSS-анимации</li>
+                            <li><i class="fas fa-check"></i> CSS-переменные</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Технология 3: JavaScript -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h3 class="tech-title">JavaScript</h3>
+                        <div class="tech-level">
+                            <div class="level-bar">
+                                <div class="level-progress" style="width: 85%"></div>
+                            </div>
+                            <span class="level-text">85%</span>
+                        </div>
+                        <p class="tech-description">
+                            ES6+, асинхронное программирование, работа с DOM. Создаю интерактивные 
+                            интерфейсы и реализую сложную логику на стороне клиента.
+                        </p>
+                        <ul class="tech-features">
+                            <li><i class="fas fa-check"></i> ES6+ синтаксис</li>
+                            <li><i class="fas fa-check"></i> Async/await</li>
+                            <li><i class="fas fa-check"></i> Работа с API</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Технология 4: React.js -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h3 class="tech-title">React.js</h3>
+                        <div class="tech-level">
+                            <div class="level-bar">
+                                <div class="level-progress" style="width: 80%"></div>
+                            </div>
+                            <span class="level-text">80%</span>
+                        </div>
+                        <p class="tech-description">
+                            Компонентный подход, хуки, управление состоянием. Разрабатываю 
+                            современные SPA-приложения с использованием экосистемы React.
+                        </p>
+                        <ul class="tech-features">
+                            <li><i class="fas fa-check"></i> Хуки (Hooks)</li>
+                            <li><i class="fas fa-check"></i> React Router</li>
+                            <li><i class="fas fa-check"></i> Контекст API</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Технология 5: Git & GitHub -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h3 class="tech-title">Git & GitHub</h3>
+                        <div class="tech-level">
+                            <div class="level-bar">
+                                <div class="level-progress" style="width: 88%"></div>
+                            </div>
+                            <span class="level-text">88%</span>
+                        </div>
+                        <p class="tech-description">
+                            Контроль версий, ветвление, совместная работа. Использую Git для 
+                            управления кодом и GitHub для хостинга проектов и коллаборации.
+                        </p>
+                        <ul class="tech-features">
+                            <li><i class="fas fa-check"></i> Ветвление (Branching)</li>
+                            <li><i class="fas fa-check"></i> Pull Requests</li>
+                            <li><i class="fas fa-check"></i> GitHub Actions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Технология 6: UI/UX Дизайн -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="tech-content">
+                        <h3 class="tech-title">UI/UX Дизайн</h3>
+                        <div class="tech-level">
+                            <div class="level-bar">
+                                <div class="level-progress" style="width: 75%"></div>
+                            </div>
+                            <span class="level-text">75%</span>
+                        </div>
+                        <p class="tech-description">
+                            Figma, Adobe XD, проектирование интерфейсов. Создаю удобные и 
+                            эстетичные интерфейсы с учетом принципов пользовательского опыта.
+                        </p>
+                        <ul class="tech-features">
+                            <li><i class="fas fa-check"></i> Прототипирование</li>
+                            <li><i class="fas fa-check"></i> Дизайн-системы</li>
+                            <li><i class="fas fa-check"></i> User Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== СЕКЦИЯ КОНТАКТОВ ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Связаться со мной</h2>
+                <p class="section-subtitle">Готовы обсудить ваш проект или сотрудничество</p>
+            </div>
+            
+            <!-- Форма обратной связи -->
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Ваш email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Ваше сообщение" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submitBtn">Отправить сообщение</button>
+                </form>
+            </div>
+            
+            <!-- Область для уведомлений -->
+            <div class="notification" id="notification"></div>
+        </div>
+    </section>
+
+    <!-- ========== МОДАЛЬНОЕ ОКНО ========== -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3>Свяжитесь со мной</h3>
+            <p><i class="fas fa-envelope"></i> Email: samira.dev@example.com</p>
+            <p><i class="fas fa-phone"></i> Телефон: +7 (999) 123-45-67</p>
+            <p><i class="fab fa-github"></i> GitHub: github.com/samira-dev</p>
+            <p><i class="fab fa-linkedin"></i> LinkedIn: linkedin.com/in/samira-dev</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключение JavaScript файла -->
+    <script src="script.js"></script>
+</body>
+</html>

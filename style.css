@@ -1,0 +1,642 @@
+/* ========== ОБЩИЕ СТИЛИ ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Учет padding и border в ширине элемента */
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    scroll-behavior: smooth; /* Плавная прокрутка при переходе по якорям */
+}
+
+.container {
+    max-width: 1200px; /* Максимальная ширина контейнера */
+    margin: 0 auto; /* Центрирование */
+    padding: 0 20px; /* Отступы по бокам */
+}
+
+a {
+    text-decoration: none; /* Убираем подчеркивание ссылок */
+    color: inherit; /* Наследуем цвет от родителя */
+}
+
+/* ========== КНОПКИ ========== */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 50px; /* Закругленные углы */
+    font-weight: 600;
+    transition: all 0.3s ease; /* Плавные анимации */
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid #4a6cf7;
+    color: #4a6cf7;
+}
+
+.btn-secondary:hover {
+    background-color: #4a6cf7;
+    color: white;
+    transform: translateY(-3px); /* Эффект поднятия */
+    box-shadow: 0 10px 20px rgba(74, 108, 247, 0.2);
+}
+
+/* ========== ЗАГОЛОВКИ СЕКЦИЙ ========== */
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #222;
+    position: relative;
+    display: inline-block;
+}
+
+/* Декоративная линия под заголовком */
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(to right, #4a6cf7, #6a8aff);
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+
+/* ========== НАВИГАЦИЯ ========== */
+.navbar {
+    position: fixed; /* Фиксированное позиционирование */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95); /* Полупрозрачный фон */
+    backdrop-filter: blur(10px); /* Эффект размытия фона */
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    z-index: 1001; /* Поверх других элементов */
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #222;
+}
+
+.nav-logo span {
+    color: #4a6cf7; /* Акцентный цвет точки */
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #555;
+    transition: color 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #4a6cf7;
+}
+
+/* Линия под активной ссылкой */
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #4a6cf7;
+    border-radius: 1px;
+}
+
+/* ========== БУРГЕР-МЕНЮ ========== */
+.hamburger {
+    display: none; /* Скрыто на десктопе */
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    z-index: 1002;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* Анимация превращения в крестик */
+.hamburger.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ========== HERO СЕКЦИЯ ========== */
+.hero {
+    padding: 150px 0 100px;
+    background: linear-gradient(135deg, #f5f7ff 0%, #e3e9ff 100%);
+    overflow: hidden;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1; /* Занимает доступное пространство */
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #222;
+    line-height: 1.2;
+}
+
+.hero h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #4a6cf7;
+    font-weight: 500;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+    max-width: 90%;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; /* Перенос на новую строку при нехватке места */
+}
+
+.hero-buttons .btn:first-child {
+    background: linear-gradient(to right, #4a6cf7, #6a8aff);
+    color: white;
+    border: none;
+}
+
+.hero-buttons .btn:first-child:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(74, 108, 247, 0.3);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+    transition: transform 0.5s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.03); /* Эффект увеличения при наведении */
+}
+
+/* ========== СЕКЦИЯ ДОСТИЖЕНИЙ ========== */
+.achievements {
+    padding: 100px 0;
+    background-color: white;
+}
+
+.achievements-grid {
+    display: flex;
+    flex-wrap: wrap; /* Перенос карточек на новую строку */
+    gap: 30px;
+    justify-content: center;
+}
+
+.achievement-card {
+    flex: 1 1 calc(50% - 30px); /* Две карточки в ряд с отступами */
+    min-width: 300px; /* Минимальная ширина */
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    gap: 20px;
+    border: 1px solid #f0f0f0;
+}
+
+.achievement-card:hover {
+    transform: translateY(-10px); /* Эффект поднятия */
+    box-shadow: 0 15px 35px rgba(74, 108, 247, 0.1);
+    border-color: #4a6cf7;
+}
+
+.achievement-icon {
+    flex-shrink: 0; /* Не сжимается при уменьшении контейнера */
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #4a6cf7, #6a8aff);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+}
+
+.achievement-content {
+    flex: 1;
+}
+
+.achievement-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.achievement-description {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.achievement-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+    color: #4a6cf7;
+}
+
+.achievement-stats i {
+    margin-right: 5px;
+}
+
+/* ========== СЕКЦИЯ ТЕХНОЛОГИЙ ========== */
+.technologies {
+    padding: 100px 0;
+    background-color: #f8f9ff;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); /* Адаптивная сетка */
+    gap: 30px;
+}
+
+.tech-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(74, 108, 247, 0.1);
+}
+
+.tech-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #4a6cf7;
+}
+
+.tech-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.tech-level {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.level-bar {
+    flex: 1;
+    height: 10px;
+    background-color: #e9ecef;
+    border-radius: 5px;
+    overflow: hidden; /* Скрывает выступающие части */
+}
+
+.level-progress {
+    height: 100%;
+    background: linear-gradient(to right, #4a6cf7, #6a8aff);
+    border-radius: 5px;
+}
+
+.level-text {
+    font-weight: 600;
+    color: #4a6cf7;
+    min-width: 40px; /* Фиксированная ширина для выравнивания */
+}
+
+.tech-description {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.tech-features {
+    list-style: none;
+}
+
+.tech-features li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.tech-features i {
+    color: #4a6cf7;
+    margin-right: 10px;
+}
+
+/* ========== СЕКЦИЯ КОНТАКТОВ ========== */
+.contact {
+    padding: 100px 0;
+    background-color: #f8f9ff;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(74, 108, 247, 0.1);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #4a6cf7; /* Изменение цвета рамки при фокусе */
+}
+
+#submitBtn {
+    width: 100%;
+    background: linear-gradient(to right, #4a6cf7, #6a8aff);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#submitBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(74, 108, 247, 0.3);
+}
+
+/* ========== УВЕДОМЛЕНИЯ ========== */
+.notification {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 500;
+    display: none; /* По умолчанию скрыто */
+}
+
+.notification.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    display: block;
+}
+
+.notification.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    display: block;
+}
+
+/* ========== МОДАЛЬНОЕ ОКНО ========== */
+.modal {
+    display: none; /* Скрыто по умолчанию */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Полупрозрачный черный фон */
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666;
+    transition: color 0.3s ease;
+}
+
+.close-modal:hover {
+    color: #333;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    background: #f0f4ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #4a6cf7;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: #4a6cf7;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* ========== АДАПТИВНОСТЬ (МЕДИА-ЗАПРОСЫ) ========== */
+/* Для планшетов и маленьких десктопов */
+@media (max-width: 992px) {
+    .hero-container {
+        flex-direction: column; /* Колонка вместо ряда */
+        text-align: center;
+    }
+    
+    .hero p {
+        max-width: 100%; /* Занимает всю ширину */
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .achievement-card {
+        flex: 1 1 100%; /* Одна карточка в ряд */
+    }
+    
+    .tech-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+    
+    .hamburger {
+        display: flex; /* Показываем бургер-меню */
+    }
+    
+    /* Скрываем меню на мобильных */
+    .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%; /* Скрыто за левым краем */
+        flex-direction: column;
+        background-color: white;
+        width: 100%;
+        text-align: center;
+        padding: 30px 0;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+        gap: 0;
+    }
+    
+    /* Класс для показа меню */
+    .nav-menu.active {
+        left: 0; /* Сдвигаем в видимую область */
+    }
+    
+    .nav-item {
+        margin: 15px 0;
+    }
+    
+    .nav-link {
+        font-size: 1.2rem;
+        padding: 10px 0;
+    }
+}
+
+/* Для мобильных телефонов */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem; /* Уменьшаем размер заголовка */
+    }
+    
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .tech-grid {
+        grid-template-columns: 1fr; /* Одна колонка */
+    }
+    
+    .contact-form {
+        padding: 25px; /* Уменьшаем отступы */
+    }
+    
+    .hero-buttons {
+        flex-direction: column; /* Кнопки в колонку */
+    }
+    
+    .hero-buttons .btn {
+        width: 100%; /* Полная ширина */
+        margin-bottom: 10px;
+    }
+}
